@@ -100,3 +100,11 @@
     display: none;
   }
 }
+.cartIcon svg {
+  color: green; /* Change this to any color you like */
+}
+.cartCount{
+  color: white
+
+}
+
