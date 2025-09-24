@@ -27,3 +27,31 @@ It is originally based on [this repository](https://github.com/machadop1407/reac
 ## Original Repository
 - Source: [React Website Tutorial](https://github.com/machadop1407/react-website-tutorial)
 - Note: All enhancements are implemented on top of this original project.
+
+Evaluation of AI-generated Implementation
+
+Strengths:
+
+AI helped quickly generate the basic functionality for the search, sort, and add-to-cart features.
+
+Reduced development time for repetitive code like mapping menu items or creating reusable components.
+
+Shortcomings / Limitations:
+
+Some generated code lacked proper state management; had to manually pass cart and setCart via props.
+
+Styling was basic; had to enhance CSS for the cart page, buttons, and menu items.
+
+AI did not implement quantity management (+ / -) in the cart automatically; added manually.
+
+Some generated code was not optimized for reusability or performance.
+
+Improvements Suggested:
+
+Use context or Redux for better state management for larger projects.
+
+Refactor repeated code into reusable functions/components.
+
+Add validation for edge cases (e.g., item quantity cannot be negative).
+
+Enhance UI/UX for better responsiveness.
